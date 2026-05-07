@@ -1,0 +1,6 @@
+# Plex API Configuration
+# Copy this file to local.properties and fill in your actual values
+# local.properties is already in .gitignore and will not be committed
+
+plex.api.host=http:/your-plex-server:5140
+plex.api.key=your-api-key-here
